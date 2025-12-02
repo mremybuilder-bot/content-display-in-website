@@ -1,0 +1,39 @@
+.pimg3{
+    position:reletive;
+    opacity:0.7;
+    background-image:url("dog.webp");
+    min-height:400px;
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+.section {
+    padding:50px 80px;
+text-align:center;
+}
+.section-light {
+    background-color:rgba(240, 255, 255, 0.765);
+    color:rgba(250, 235, 215, 0.222)
+}
+.section-dark {
+    background-color:rgba(240, 255, 255, 0.171);
+    color:rgb(0, 0, 0)
+}
+.ptext {
+    position:absolute;
+    top:50%;
+width:100%;
+text-align:center;
+color:rgb(2, 2, 90);
+font-size:27px;
+letter-spacing:8px;
+text-transform:uppercase;
+}
+.ptext .border {
+background-color:black;
+color:aqua;
+padding:20px;
+}
+.ptext .border .trans {
+}
